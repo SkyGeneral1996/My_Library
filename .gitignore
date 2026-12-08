@@ -1,0 +1,23 @@
+# Локальные сведения и секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+inventory.local.csv
+private/
+local/
+logs/
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+# Большие и чувствительные образы не хранятся в этой библиотеке
+*.iso
+*.wim
+*.vhd
+*.vhdx
+*.qcow2
